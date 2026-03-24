@@ -1,0 +1,100 @@
+body {
+    background: #222;
+    margin: 0;
+    overflow: hidden;
+}
+
+.div {
+    width: 100px;
+    height: 100px;
+    border-radius: 25px;
+    position: absolute;
+    animation: move 6s infinite linear;
+}
+
+/* الحركة + الألوان + الدوران */
+@keyframes move {
+    0% {
+        transform: translate(0, 0) rotate(0deg);
+        background: red;
+    }
+
+    25% {
+        transform: translate(0, calc(100vh - 100px)) rotate(90deg);
+        background: blue;
+    }
+
+    50% {
+        transform: translate(calc(100vw - 100px), calc(100vh - 100px)) rotate(180deg);
+        background: green;
+    }
+
+    75% {
+        transform: translate(calc(100vw - 100px), 0) rotate(270deg);
+        background: yellow;
+    }
+
+    100% {
+        transform: translate(0, 0) rotate(360deg);
+        background: red;
+    }
+}
+
+/* Animation */
+
+.sign_up {
+
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: aqua;
+    padding: 50px;
+    border-radius: 10px;
+}
+
+.sign_up input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 200px;
+    background-color: #222;
+    border-radius: 10px;
+    color: white;
+
+}
+.sign_up input:hover {
+    background-color: #000;
+
+}
+h2 {
+    margin: 0 0 20px 0;
+}
+
+.logo {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  color: blue;
+  font-family: Arial, sans-serif;
+  animation: logoColor 1s infinite;
+}
+
+@keyframes logoColor {
+  from {
+    color: blue;
+  }
+  to {
+    color: white;
+  }
+}
+a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #222;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+}
